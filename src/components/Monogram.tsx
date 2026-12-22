@@ -3,7 +3,7 @@ type MonogramProps = {
   className?: string
 }
 
-export function Monogram({ size = 36, className }: MonogramProps) {
+export function Monogram({ size = 40, className }: MonogramProps) {
   return (
     <svg
       className={className}
@@ -24,18 +24,20 @@ export function Monogram({ size = 36, className }: MonogramProps) {
         strokeWidth="1.5"
       />
       <path
-        d="M12 42c7.2-8.4 14.4-8.4 20 0s12.8 8.4 20 0"
-        stroke="#C67D3B"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-      />
-      <path
-        d="M16.5 22.5h11.2c5.6 0 9.1 2.9 9.1 7.8s-3.5 7.8-9.1 7.8H16.5V22.5Zm6.4 4.6v6.4h4.3c2.4 0 3.8-1.2 3.8-3.2s-1.4-3.2-3.8-3.2h-4.3Z"
         fill="#F7F8FA"
+        fillRule="evenodd"
+        d="M11.5 16.5h9.2c6.4 0 10.4 3.7 10.4 10.3S27.1 37.1 20.7 37.1H11.5V16.5Zm4.3 4.2v12.2h4.5c3.5 0 5.6-2.3 5.6-6.1s-2.1-6.1-5.6-6.1h-4.5Z"
       />
       <path
-        d="M38.4 22.5H51v4.4h-7.8v2.6H50v4.2h-6.8v4.4h-4.8V22.5Z"
         fill="#C67D3B"
+        fillRule="evenodd"
+        d="M33.4 16.5h9.2c6.4 0 10.4 3.7 10.4 10.3S48.9 37.1 42.6 37.1h-9.2V16.5Zm4.3 4.2v12.2h4.5c3.5 0 5.6-2.3 5.6-6.1s-2.1-6.1-5.6-6.1h-4.5Z"
+      />
+      <path
+        d="M14 46.5c6.4-5.6 12.8-5.6 18 0s11.6 5.6 18 0"
+        stroke="#C67D3B"
+        strokeWidth="2"
+        strokeLinecap="round"
       />
     </svg>
   )

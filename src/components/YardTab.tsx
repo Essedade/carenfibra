@@ -14,6 +14,20 @@ type YardTabProps = {
   onChange: (next: YardInputs) => void
 }
 
+function savingDetailLabel(
+  annualSaving: number,
+  savingPercent: number,
+  savingPerHull: number,
+): string {
+  if (annualSaving > 0) {
+    return `Risparmio ${formatPercent(savingPercent, 1)} · ${formatEuro(savingPerHull)}/scafo`
+  }
+  if (annualSaving < 0) {
+    return `Differenza +${formatPercent(Math.abs(savingPercent), 1)} · ${formatEuro(Math.abs(savingPerHull))}/scafo`
+  }
+  return 'Nessun risparmio'
+}
+
 export function YardTab({ inputs, onChange }: YardTabProps) {
   const results = computeYard(inputs)
   const maxCost = Math.max(
@@ -108,8 +122,7 @@ export function YardTab({ inputs, onChange }: YardTabProps) {
               <p>Risparmio annuo stimato per il cantiere</p>
               <strong data-testid="kpi-saving">{formatEuro(results.annualSaving)}/anno</strong>
               <span data-testid="kpi-saving-detail">
-                {formatPercent(-Math.abs(results.savingPercent), 1)} ·{' '}
-                {formatEuro(results.savingPerHull)}/scafo
+                {savingDetailLabel(results.annualSaving, results.savingPercent, results.savingPerHull)}
               </span>
             </article>
           </div>

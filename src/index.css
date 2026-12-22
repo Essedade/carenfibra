@@ -430,6 +430,10 @@ input {
   display: block;
 }
 
+.chart-svg text {
+  font-variant-numeric: tabular-nums;
+}
+
 .chart-grid {
   stroke: #e6ebf1;
   stroke-width: 1;
@@ -640,6 +644,10 @@ input {
   line-height: 1.5;
 }
 
+.site-footer svg {
+  flex: 0 0 auto;
+}
+
 .site-footer p {
   margin: 0;
 }
@@ -686,5 +694,22 @@ input {
 
   .kpi-card strong {
     font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 479px) {
+  .chart-card {
+    padding: 16px 10px 12px;
+  }
+
+  .chart-svg {
+    min-height: 390px;
+  }
+
+  .chart-axis,
+  .chart-label,
+  .chart-mol,
+  .chart-axis-title {
+    font-size: 13px;
   }
 }
