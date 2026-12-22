@@ -47,7 +47,7 @@ export function YardTab({ inputs, onChange }: YardTabProps) {
         <h2>Simulatore Cantiere & Impatto Ambientale</h2>
         <p>
           Confronto tra il costo di discarica tradizionale e il conferimento
-          CARENAFIBRA, con le tonnellate di GFRP sottratte allo smaltimento.
+          CARENFIBRA, con le tonnellate di GFRP sottratte allo smaltimento.
         </p>
       </section>
 
@@ -96,7 +96,7 @@ export function YardTab({ inputs, onChange }: YardTabProps) {
           />
           <SliderField
             id="conferimento"
-            label="Conferimento CARENAFIBRA"
+            label="Conferimento CARENFIBRA"
             value={inputs.conferimento}
             min={300}
             max={600}
@@ -147,7 +147,7 @@ export function YardTab({ inputs, onChange }: YardTabProps) {
             </div>
             <div className="bar-row">
               <div className="bar-meta">
-                <span>Conferimento CARENAFIBRA</span>
+                <span>Conferimento CARENFIBRA</span>
                 <strong data-testid="bar-conferimento">
                   {formatEuro(results.conferimentoAnnualCost)}
                 </strong>

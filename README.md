@@ -1,4 +1,4 @@
-# CARENAFIBRA
+# CARENFIBRA
 
 Simulatore dimostrativo riservato per il recupero industriale di scafi in vetroresina (GFRP) a fine vita.
 

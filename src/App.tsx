@@ -29,7 +29,7 @@ export default function App() {
         <div className="header-inner">
           <div className="brand-block">
             <p className="brand-kicker">Simulatore dimostrativo riservato</p>
-            <h1>CARENAFIBRA</h1>
+            <h1>CARENFIBRA</h1>
             <p className="brand-subtitle">
               Recupero industriale di scafi in vetroresina (GFRP) a fine vita
             </p>
